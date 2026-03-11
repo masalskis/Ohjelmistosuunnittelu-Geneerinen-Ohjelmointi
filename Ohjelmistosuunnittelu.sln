@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Esimerkkikoodit", "Esimerkkikoodit", "{FA6AEDF2-2C85-FFE8-FE1B-456C5F87D4FA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DataStorage", "DataStorage", "{80B53E50-BA87-01BC-B9A9-9516162695B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Esimerkkikoodit", "Esimerkkikoodit\DataStorage\Esimerkkikoodit.csproj", "{C9C0EA66-C92A-2BE9-CB97-9839C3757B5E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C9C0EA66-C92A-2BE9-CB97-9839C3757B5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9C0EA66-C92A-2BE9-CB97-9839C3757B5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9C0EA66-C92A-2BE9-CB97-9839C3757B5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9C0EA66-C92A-2BE9-CB97-9839C3757B5E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{80B53E50-BA87-01BC-B9A9-9516162695B1} = {FA6AEDF2-2C85-FFE8-FE1B-456C5F87D4FA}
+		{C9C0EA66-C92A-2BE9-CB97-9839C3757B5E} = {80B53E50-BA87-01BC-B9A9-9516162695B1}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {380362B5-FC8E-416E-AF97-98AB7E77A111}
+	EndGlobalSection
+EndGlobal
