@@ -2,6 +2,8 @@
 using System.Collections.Generic;
 // Esimerkkikoodi, joka näyttää kuinka tulostaa listan sisältö konsoliin generisen metodin avulla.
 
+
+
 // Luodaan kolme erilaista listaa: yksi merkkijonoista, yksi kokonaisluvuista ja yksi desimaaliluvuista.
 List<string> names = new List<string>() {"Matti", "Teppo", "Jussi", "Kalle", "Pekka"};
 List<int> numbers = new List<int>() {1, 2, 3, 4, 5};
